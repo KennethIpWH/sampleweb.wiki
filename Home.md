@@ -1,1 +1,1 @@
-Welcome to the sampleweb wiki!
+This is a exercise for learning on NodeJS and React.
